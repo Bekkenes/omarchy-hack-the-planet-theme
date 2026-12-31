@@ -19,7 +19,7 @@ green, electric cyan and hot magenta, with a bitmap Gibson-mainframe wallpaper.
 
 ## Install
 
-Once listed in the Omarchy theme registry:
+From the Omarchy theme registry:
 
 ```sh
 omarchy theme install hack-the-planet
