@@ -1,5 +1,7 @@
 # Hack the Planet
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/hack-the-planet)
+
 A late-90s cyberpunk theme for Omalauncher / Omarchy: terminal black, acid
 green, electric cyan and hot magenta, with a bitmap Gibson-mainframe wallpaper.
 
@@ -17,7 +19,7 @@ green, electric cyan and hot magenta, with a bitmap Gibson-mainframe wallpaper.
 
 ## Install
 
-Once listed in the Omarchy theme registry:
+From the Omarchy theme registry:
 
 ```sh
 omarchy theme install hack-the-planet
